@@ -11,6 +11,7 @@ import random
 import torch
 from vllm import LLM, SamplingParams
 
+
 def load_vllm_model(args):
     model_name_to_hf_name = {
         "Phi-4": "microsoft/phi-4",
@@ -23,11 +24,12 @@ def load_vllm_model(args):
         "Qwen2.5-7b": "Qwen/Qwen2.5-7B",
         "Mistral-7b-v3": "mistralai/Mistral-7B-v0.3",
     }
-    
+
     model = LLM(model_name_to_hf_name[args.model], tensor_parallel_size=args.num_gpus, trust_remote_code=True)
     tokenizer = model.get_tokenizer()
-    
-    return model, tokenizer 
+
+    return model, tokenizer
+
 
 def create_dataset(args):
     if args.dataset == "UltraChat":
@@ -45,48 +47,59 @@ def create_dataset(args):
     elif args.dataset == "FineWeb":
         dataset = load_dataset("HuggingFaceFW/fineweb", name="sample-10BT", split="train", trust_remote_code=True)
         get_prompt = lambda x: x["text"]
+    elif args.dataset == "CodeAlpaca":
+        dataset = load_dataset("HuggingFaceH4/CodeAlpaca_20K", split="train")
+        get_prompt = lambda x: x["prompt"]
     return dataset, get_prompt
 
+
+from openai import OpenAI
+
+
 def load_chat_api_model(args):
+    # ✅ 统一初始化 OpenRouter client
+    client = OpenAI(
+        api_key=args.api_key,
+        base_url="https://openrouter.ai/api/v1"
+    )
+
     if args.model == "ChatGPT":
-        client = OpenAI(api_key=args.api_key)
         api_call = lambda x: client.chat.completions.create(
-            model="gpt-4o-2024-08-06",
+            model="openai/gpt-4o-2024-08-06",  # ChatGPT
             messages=[{"role": "user", "content": x}],
             max_tokens=args.max_tokens,
         ).choices[0].message.content
+
     elif args.model == "Claude":
-        client = Anthropic(api_key=args.api_key)
-        api_call = lambda x: client.messages.create(
-            model="claude-3-5-sonnet-20241022",
+        api_call = lambda x: client.chat.completions.create(
+            model="anthropic/claude-3.5-sonnet-20241022",  # Claude
             messages=[{"role": "user", "content": x}],
             max_tokens=args.max_tokens,
-        ).content[0].text
+        ).choices[0].message.content
+
     elif args.model == "Grok":
-        client = OpenAI(
-            api_key=args.api_key,
-            base_url="https://api.x.ai/v1",
-        )
         api_call = lambda x: client.chat.completions.create(
-            model="grok-beta",
+            model="x-ai/grok-code-fast-1",  # Grok
             messages=[{"role": "user", "content": x}],
             max_tokens=args.max_tokens,
         ).choices[0].message.content
+
     elif args.model == "Gemini":
-        genai.configure(api_key=args.api_key)
-        model = genai.GenerativeModel("gemini-1.5-pro-002")
-        api_call = lambda x: model.generate_content(x, generation_config={"max_output_tokens": args.max_tokens}).text
-    elif args.model == "DeepSeek":
-        client = OpenAI(
-            api_key=args.api_key,            
-            base_url="https://api.deepseek.com"
-        )
         api_call = lambda x: client.chat.completions.create(
-            model="deepseek-chat",
+            model="google/gemini-2.5-flash-lite",  # Gemini
             messages=[{"role": "user", "content": x}],
             max_tokens=args.max_tokens,
         ).choices[0].message.content
+
+    elif args.model == "DeepSeek":
+        api_call = lambda x: client.chat.completions.create(
+            model="deepseek/deepseek-chat",  # DeepSeek
+            messages=[{"role": "user", "content": x}],
+            max_tokens=args.max_tokens,
+        ).choices[0].message.content
+
     return api_call
+
 
 def generate_responses_chat_api(args):
     # form api call function
@@ -107,6 +120,7 @@ def generate_responses_chat_api(args):
         with open(args.output_path, "w") as file:
             json.dump(data, file)
 
+
 def generate_responses_instruct_llm(args):
     # load model
     model, tokenizer = load_vllm_model(args)
@@ -120,10 +134,11 @@ def generate_responses_instruct_llm(args):
     for i in random_indices:
         prompt = get_prompt(dataset[i])
         data.append([{"role": "user", "content": prompt}])
-        
-        formatted_prompt = tokenizer.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False, add_generation_prompt=True)
+
+        formatted_prompt = tokenizer.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False,
+                                                         add_generation_prompt=True)
         all_prompts.append(formatted_prompt)
-        
+
     outputs = model.generate(
         all_prompts,
         SamplingParams(
@@ -131,7 +146,7 @@ def generate_responses_instruct_llm(args):
             max_tokens=1024,
         )
     )
-    
+
     for i in range(args.num_samples):
         response = outputs[i].outputs[0].text
         # remove some artifacts
@@ -142,13 +157,14 @@ def generate_responses_instruct_llm(args):
         data[i].append({"role": "assistant", "content": response})
 
     with open(args.output_path, "w") as file:
-        json.dump(data, file) 
+        json.dump(data, file)
+
 
 def generate_responses_base_llm(args):
     model, tokenizer = load_vllm_model(args)
-    
+
     dataset, get_prompt = create_dataset(args)
-    
+
     random_indices = random.sample(range(len(dataset)), args.num_samples)
     data = []
     all_prompts = []
@@ -156,7 +172,7 @@ def generate_responses_base_llm(args):
         prompt = get_prompt(dataset[i])
         tokens = tokenizer.encode(prompt, padding=False)[:32]
         truncated_prompt = tokenizer.decode(tokens, skip_special_tokens=True)
-        
+
         all_prompts.append(truncated_prompt)
         data.append([{"role": "user", "content": truncated_prompt}])
 
@@ -168,12 +184,13 @@ def generate_responses_base_llm(args):
             max_tokens=1024,
         )
     )
-    
+
     for i in range(args.num_samples):
         data[i].append({"role": "assistant", "content": outputs[i].outputs[0].text})
 
     with open(args.output_path, "w") as file:
         json.dump(data, file)
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
@@ -182,32 +199,31 @@ if __name__ == "__main__":
     parser.add_argument("--device", type=str, default="cuda", help="the device to use for generation")
     parser.add_argument("--num_gpus", type=int, default=1, help="the number of gpus to use for generation")
     parser.add_argument("--api_key", type=str, default=None, help="the api key to use for generation")
-    
+
     # data
-    parser.add_argument("--dataset", type=str, default="UltraChat", 
-                        choices=["UltraChat", "Cosmopedia", "LmsysChat", "WildChat", "FineWeb"], 
+    parser.add_argument("--dataset", type=str, default="CodeAlpaca",
                         help="the dataset to generate responses from")
-    parser.add_argument("--model", type=str, default=None, 
-                        choices=["ChatGPT", "Claude", "Grok", "Gemini", "DeepSeek", 
+    parser.add_argument("--model", type=str, default=None,
+                        choices=["ChatGPT", "Claude", "Grok", "Gemini", "DeepSeek",
                                  "Llama3.1-8b-it", "Gemma2-9b-it", "Qwen2.5-7b-it", "Mistral-7b-v3-it", "Phi-4",
-                                 "Llama3.1-8b", "Gemma2-9b", "Qwen2.5-7b", "Mistral-7b-v3"], 
+                                 "Llama3.1-8b", "Gemma2-9b", "Qwen2.5-7b", "Mistral-7b-v3"],
                         help="the model to generate responses from")
     parser.add_argument("--num_samples", type=int, default=11_000, help="the number of samples to generate")
     parser.add_argument("--output_path", type=str, default=None, help="the path to save the output")
-    
+
     # sampling hyperparameters
     parser.add_argument("--temperature", type=float, default=0, help="the temperature of the sampling")
     parser.add_argument("--repetition_penalty", type=float, default=1.1, help="the repetition penalty of the sampling")
     parser.add_argument("--max_tokens", type=int, default=1024, help="the maximum number of tokens to generate")
-    
+
     args = parser.parse_args()
     print(args)
-    
+
     random.seed(args.seed)
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
     os.makedirs(os.path.dirname(args.output_path), exist_ok=True)
-    
+
     if args.model in ["ChatGPT", "Claude", "Grok", "Gemini", "DeepSeek"]:
         generate_responses_chat_api(args)
     elif args.model in ["Llama3.1-8b-it", "Gemma2-9b-it", "Qwen2.5-7b-it", "Mistral-7b-v3-it", "Phi-4"]:
@@ -215,4 +231,3 @@ if __name__ == "__main__":
     else:
         assert args.dataset == "FineWeb"
         generate_responses_base_llm(args)
-    

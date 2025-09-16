@@ -1,0 +1,1347 @@
+{
+  "Grok": {
+    "naming": {
+      "variables": {
+        "count": 3.1910092705964668,
+        "cases": {
+          "lowercase": 2.544126241963764,
+          "PascalCase": 0.522149302707137,
+          "camelCase": 0.4873023478677527,
+          "snake_case": 0.9480472948763884,
+          "UPPERCASE": 0.036036036036036036
+        },
+        "length": {
+          "avg": 4.309011231055367,
+          "min": 3.014693020815113,
+          "max": 5.979709637921987
+        },
+        "single_char_count": 0.36802518803568307
+      },
+      "functions": {
+        "count": 1.2349134161273394,
+        "cases": {
+          "camelCase": 0.3554119547657512,
+          "snake_case": 0.6076255799878959,
+          "PascalCase": 0.02165506573859242,
+          "UPPERCASE": 0,
+          "lowercase": 0.2824644549763033
+        },
+        "length": {
+          "avg": 4.281524306257558,
+          "min": 3.950848347035158,
+          "max": 4.637747070141683
+        },
+        "single_char_count": 0
+      },
+      "classes": {
+        "count": 0.3592793423124016,
+        "cases": {
+          "PascalCase": 0.273371104815864,
+          "camelCase": 0,
+          "snake_case": 0.0007892659826361484,
+          "UPPERCASE": 0,
+          "lowercase": 0.07196749854904237
+        },
+        "length": {
+          "avg": 1.0724135896560245,
+          "min": 1.0153926884729754,
+          "max": 1.1436067867762814
+        },
+        "single_char_count": 0
+      }
+    },
+    "comments": {
+      "total_comments": 1.7449711387091131,
+      "single_line_comments": 1.5964666783277943,
+      "python_comments": 0.9088682875634074,
+      "block_comments": 0.04757740073465104,
+      "docstrings": 0.10092705964666783,
+      "comment_density": 12.07967114680885
+    },
+    "syntax": {
+      "functions_count": {
+        "_value": 0.47105125065593845
+      },
+      "classes_count": {
+        "_value": 0.15550113695994403
+      },
+      "control_flow": {
+        "if_statements": 0.23456358229840826,
+        "for_loops": 0.38376771033758966,
+        "while_loops": 0.023438866538394262,
+        "try_except": 0.03935630575476649
+      },
+      "indentation": {
+        "avg_spaces": 3.985730294294232,
+        "avg_tabs": 0.000677178340288363,
+        "mixes_tabs_spaces": 0
+      },
+      "line_length": {
+        "avg": 34.209593345819464,
+        "max": 74.9776106349484
+      },
+      "empty_lines": {
+        "_value": 1.2095504635298233
+      }
+    },
+    "consistency": {
+      "quotes": {
+        "single_quotes": {
+          "_value": 0.8940003498338289
+        },
+        "double_quotes": {
+          "_value": 2.427846772782928
+        }
+      },
+      "operator_spacing": {
+        "+": {
+          "with_spaces": 0.511282140983033,
+          "without_spaces": 0.3162497813538569
+        },
+        "-": {
+          "with_spaces": 0.8100402308903271,
+          "without_spaces": 1.736575126814763
+        },
+        "*": {
+          "with_spaces": 0.2044778730103201,
+          "without_spaces": 1.162147979709638
+        },
+        "/": {
+          "with_spaces": 0.055448661885604336,
+          "without_spaces": 0.8000699667657862
+        },
+        "=": {
+          "with_spaces": 2.3375896449186637,
+          "without_spaces": 0.8082910617456708
+        },
+        "==": {
+          "with_spaces": 0.206401959069442,
+          "without_spaces": 0.019590694420150427
+        },
+        "!=": {
+          "with_spaces": 0.05299982508308553,
+          "without_spaces": 0.00017491691446562882
+        },
+        ">": {
+          "with_spaces": 0.1128214098303306,
+          "without_spaces": 0.44866188560433795
+        },
+        "<": {
+          "with_spaces": 0.18068917264299458,
+          "without_spaces": 0.4217246807766311
+        },
+        ">=": {
+          "with_spaces": 0.0467028161623229,
+          "without_spaces": 0.00017491691446562882
+        },
+        "<=": {
+          "with_spaces": 0.09970264124540842,
+          "without_spaces": 0.0006996676578625153
+        }
+      },
+      "containers": {
+        "multi_line": {
+          "_value": 1.1603988105649816
+        },
+        "trailing_commas": {
+          "_value": 0.0090956795522127
+        }
+      }
+    },
+    "complexity": {
+      "cyclomatic_complexity": 1.5417176841000524,
+      "max_nesting_depth": 1.335490641945076,
+      "total_lines": 13.72590519503236,
+      "avg_function_lines": 0.6758910350916648
+    },
+    "patterns": {
+      "library_calls": {
+        "numpy": {
+          "_value": 0.12241566920565833
+        },
+        "pandas": {
+          "_value": 0.0397170837867247
+        },
+        "sklearn": {
+          "_value": 0
+        },
+        "matplotlib": {
+          "_value": 0.021218715995647442
+        },
+        "tensorflow": {
+          "_value": 0.01088139281828074
+        },
+        "pytorch": {
+          "_value": 0.004352557127312296
+        },
+        "requests": {
+          "_value": 0.007616974972796518
+        },
+        "React": {
+          "_value": 0.004285714285714286
+        },
+        "jQuery": {
+          "_value": 0.002857142857142857
+        },
+        "axios": {
+          "_value": 0.0014285714285714286
+        },
+        "express": {
+          "_value": 0.004285714285714286
+        },
+        "vue": {
+          "_value": 0
+        },
+        "angular": {
+          "_value": 0
+        },
+        "std": {
+          "_value": 0
+        },
+        "serde": {
+          "_value": 0
+        },
+        "tokio": {
+          "_value": 0
+        },
+        "iostream": {
+          "_value": 0.8125
+        },
+        "vector": {
+          "_value": 0.375
+        },
+        "string": {
+          "_value": 1.046875
+        },
+        "algorithm": {
+          "_value": 0.0625
+        },
+        "stdio": {
+          "_value": 0.6875
+        },
+        "stdlib": {
+          "_value": 0.25
+        },
+        "Stream": {
+          "_value": 0
+        },
+        "List": {
+          "_value": 0
+        },
+        "Map": {
+          "_value": 0.03125
+        },
+        "ArrayList": {
+          "_value": 0
+        },
+        "HashMap": {
+          "_value": 0
+        },
+        "System": {
+          "_value": 2.90625
+        },
+        "fmt": {
+          "_value": 0.3333333333333333
+        },
+        "net/http": {
+          "_value": 0
+        },
+        "encoding/json": {
+          "_value": 0
+        }
+      },
+      "try_except_count": {
+        "_value": {
+          "_value": 0.03148504460381319
+        }
+      },
+      "early_returns": {
+        "_value": {
+          "_value": 0.7538919013468602
+        }
+      },
+      "none_returns": {
+        "_value": {
+          "_value": 0.01679202378870037
+        }
+      }
+    },
+    "total_snippets": 5717
+  },
+  "Claude": {
+    "naming": {
+      "variables": {
+        "count": 3.2614798128573903,
+        "cases": {
+          "lowercase": 2.6020681731137496,
+          "camelCase": 0.4152977412731006,
+          "PascalCase": 0.5491426181514011,
+          "snake_case": 1.0357403355215171,
+          "UPPERCASE": 0.035580524344569285
+        },
+        "length": {
+          "avg": 4.304626467172073,
+          "min": 3.0544099809391785,
+          "max": 5.900190608213482
+        },
+        "single_char_count": 0.3550511176572518
+      },
+      "functions": {
+        "count": 1.5279847513429214,
+        "cases": {
+          "camelCase": 0.37798804780876494,
+          "snake_case": 0.9241268566840626,
+          "PascalCase": 0.026936026936026935,
+          "UPPERCASE": 0,
+          "lowercase": 0.3504424778761062
+        },
+        "length": {
+          "avg": 5.083916969647346,
+          "min": 4.716340322301161,
+          "max": 5.480505978166695
+        },
+        "single_char_count": 0
+      },
+      "classes": {
+        "count": 0.33304453300987696,
+        "cases": {
+          "PascalCase": 0.2808243101641635,
+          "camelCase": 0,
+          "snake_case": 0.0003902439024390244,
+          "UPPERCASE": 0,
+          "lowercase": 0.03473562331146276
+        },
+        "length": {
+          "avg": 1.0269916908021222,
+          "min": 0.9669034829319009,
+          "max": 1.0928781840235662
+        },
+        "single_char_count": 0
+      }
+    },
+    "comments": {
+      "total_comments": 1.4162190261653094,
+      "single_line_comments": 1.3134638710795357,
+      "python_comments": 0.8464737480505978,
+      "block_comments": 0.026685149887367875,
+      "docstrings": 0.07607000519840582,
+      "comment_density": 9.826786455275817
+    },
+    "syntax": {
+      "functions_count": {
+        "_value": 0.6352451914746144
+      },
+      "classes_count": {
+        "_value": 0.149887367873852
+      },
+      "control_flow": {
+        "if_statements": 0.1906082134811991,
+        "for_loops": 0.43545312770750305,
+        "while_loops": 0.024779067752555884,
+        "try_except": 0.0419338069658638
+      },
+      "indentation": {
+        "avg_spaces": 3.9037350205413786,
+        "avg_tabs": 0.00045052850459192516,
+        "mixes_tabs_spaces": 0
+      },
+      "line_length": {
+        "avg": 28.10036641851313,
+        "max": 52.49228903136372
+      },
+      "empty_lines": {
+        "_value": 1.2777681511003292
+      }
+    },
+    "consistency": {
+      "quotes": {
+        "single_quotes": {
+          "_value": 0.9171720672327153
+        },
+        "double_quotes": {
+          "_value": 1.859643042800208
+        }
+      },
+      "operator_spacing": {
+        "+": {
+          "with_spaces": 0.4082481372379137,
+          "without_spaces": 0.3004678565239993
+        },
+        "-": {
+          "with_spaces": 0.21608040201005024,
+          "without_spaces": 0.998093917865188
+        },
+        "*": {
+          "with_spaces": 0.19528677872119216,
+          "without_spaces": 0.08317449315543234
+        },
+        "/": {
+          "with_spaces": 0.04747877317622596,
+          "without_spaces": 0.7319355397678046
+        },
+        "=": {
+          "with_spaces": 2.35678391959799,
+          "without_spaces": 0.6407901576849766
+        },
+        "==": {
+          "with_spaces": 0.21729336336856697,
+          "without_spaces": 0.007970888927395598
+        },
+        "!=": {
+          "with_spaces": 0.05337029977473575,
+          "without_spaces": 0.00017328019407381737
+        },
+        ">": {
+          "with_spaces": 0.10708715993761914,
+          "without_spaces": 0.3938658811297869
+        },
+        "<": {
+          "with_spaces": 0.1606307399064287,
+          "without_spaces": 0.37116617570611676
+        },
+        ">=": {
+          "with_spaces": 0.03673540114364928,
+          "without_spaces": 0.00034656038814763474
+        },
+        "<=": {
+          "with_spaces": 0.09391786518800901,
+          "without_spaces": 0.0012129613585167215
+        }
+      },
+      "containers": {
+        "multi_line": {
+          "_value": 1.0043320048518454
+        },
+        "trailing_commas": {
+          "_value": 0.010396811644429042
+        }
+      }
+    },
+    "complexity": {
+      "cyclomatic_complexity": 1.4370126494541673,
+      "max_nesting_depth": 1.3132905908854617,
+      "total_lines": 11.89967076763126,
+      "avg_function_lines": 0.7993270952463467
+    },
+    "patterns": {
+      "library_calls": {
+        "numpy": {
+          "_value": 0.14402544298046344
+        },
+        "pandas": {
+          "_value": 0.039527487505679235
+        },
+        "sklearn": {
+          "_value": 0
+        },
+        "matplotlib": {
+          "_value": 0.014084507042253521
+        },
+        "tensorflow": {
+          "_value": 0.009541117673784643
+        },
+        "pytorch": {
+          "_value": 0.009541117673784643
+        },
+        "requests": {
+          "_value": 0.010449795547478418
+        },
+        "React": {
+          "_value": 0.0029585798816568047
+        },
+        "jQuery": {
+          "_value": 0.0029585798816568047
+        },
+        "axios": {
+          "_value": 0.0029585798816568047
+        },
+        "express": {
+          "_value": 0.0073964497041420114
+        },
+        "vue": {
+          "_value": 0.0014792899408284023
+        },
+        "angular": {
+          "_value": 0
+        },
+        "std": {
+          "_value": 0
+        },
+        "serde": {
+          "_value": 0
+        },
+        "tokio": {
+          "_value": 0
+        },
+        "stdio": {
+          "_value": 0.7619047619047619
+        },
+        "stdlib": {
+          "_value": 0.19047619047619047
+        },
+        "string": {
+          "_value": 1.4565217391304348
+        },
+        "iostream": {
+          "_value": 0.84
+        },
+        "vector": {
+          "_value": 0.68
+        },
+        "algorithm": {
+          "_value": 0
+        },
+        "Stream": {
+          "_value": 0
+        },
+        "List": {
+          "_value": 0
+        },
+        "Map": {
+          "_value": 0
+        },
+        "ArrayList": {
+          "_value": 0
+        },
+        "HashMap": {
+          "_value": 0
+        },
+        "System": {
+          "_value": 2.6666666666666665
+        },
+        "fmt": {
+          "_value": 0.4
+        },
+        "net/http": {
+          "_value": 0
+        },
+        "encoding/json": {
+          "_value": 0
+        }
+      },
+      "try_except_count": {
+        "_value": {
+          "_value": 0.03430947842661584
+        }
+      },
+      "early_returns": {
+        "_value": {
+          "_value": 0.8792237047305493
+        }
+      },
+      "none_returns": {
+        "_value": {
+          "_value": 0.02443250736440825
+        }
+      }
+    },
+    "total_snippets": 5771
+  },
+  "ChatGPT": {
+    "naming": {
+      "variables": {
+        "count": 2.45687603003113,
+        "cases": {
+          "lowercase": 2.0379280450801907,
+          "PascalCase": 0.40242914979757083,
+          "snake_case": 0.7327001356852103,
+          "camelCase": 0.33653384541526643,
+          "UPPERCASE": 0.03963239517518667
+        },
+        "length": {
+          "avg": 4.712530693511574,
+          "min": 3.5154733565281084,
+          "max": 6.170298480131844
+        },
+        "single_char_count": 0.25526460355246294
+      },
+      "functions": {
+        "count": 1.0496246108771288,
+        "cases": {
+          "camelCase": 0.24877671903167653,
+          "snake_case": 0.6237316214537171,
+          "PascalCase": 0.015306122448979591,
+          "UPPERCASE": 0,
+          "lowercase": 0.22795472492761254
+        },
+        "length": {
+          "avg": 5.232762401792799,
+          "min": 5.063175242629555,
+          "max": 5.418787767808094
+        },
+        "single_char_count": 0
+      },
+      "classes": {
+        "count": 0.3292437282548984,
+        "cases": {
+          "PascalCase": 0.25730129390018486,
+          "camelCase": 0,
+          "snake_case": 0.0016611295681063123,
+          "UPPERCASE": 0,
+          "lowercase": 0.06749846594395582
+        },
+        "length": {
+          "avg": 1.2189301918655517,
+          "min": 1.1719465299395715,
+          "max": 1.2686321186595861
+        },
+        "single_char_count": 0
+      }
+    },
+    "comments": {
+      "total_comments": 1.0192272477568212,
+      "single_line_comments": 0.9139351767075627,
+      "python_comments": 0.5865226149056949,
+      "block_comments": 0.038820728804248306,
+      "docstrings": 0.06647134224501007,
+      "comment_density": 11.225453484671261
+    },
+    "syntax": {
+      "functions_count": {
+        "_value": 0.43142281633400476
+      },
+      "classes_count": {
+        "_value": 0.15125434902032595
+      },
+      "control_flow": {
+        "if_statements": 0.16260758102911554,
+        "for_loops": 0.2613074528474638,
+        "while_loops": 0.021790880791063907,
+        "try_except": 0.015564914850759934
+      },
+      "indentation": {
+        "avg_spaces": 3.7408372405948875,
+        "avg_tabs": 0.0011278452772684599,
+        "mixes_tabs_spaces": 0
+      },
+      "line_length": {
+        "avg": 35.70919554377046,
+        "max": 68.72038088262224
+      },
+      "empty_lines": {
+        "_value": 0.4438747482146127
+      }
+    },
+    "consistency": {
+      "quotes": {
+        "single_quotes": {
+          "_value": 0.5850576817432704
+        },
+        "double_quotes": {
+          "_value": 1.5806628822559972
+        }
+      },
+      "operator_spacing": {
+        "+": {
+          "with_spaces": 0.3530488921442959,
+          "without_spaces": 0.19941402673503023
+        },
+        "-": {
+          "with_spaces": 0.4861746932796191,
+          "without_spaces": 0.8937923457242263
+        },
+        "*": {
+          "with_spaces": 0.10602453763047061,
+          "without_spaces": 0.7432704632851126
+        },
+        "/": {
+          "with_spaces": 0.03204541292803516,
+          "without_spaces": 0.8005859732649698
+        },
+        "=": {
+          "with_spaces": 1.6348654092657022,
+          "without_spaces": 0.7575535616187511
+        },
+        "==": {
+          "with_spaces": 0.1397180003662333,
+          "without_spaces": 0.006775315876213148
+        },
+        "!=": {
+          "with_spaces": 0.03680644570591467,
+          "without_spaces": 0.00018311664530305805
+        },
+        ">": {
+          "with_spaces": 0.07471159128364768,
+          "without_spaces": 0.50778245742538
+        },
+        "<": {
+          "with_spaces": 0.11865958615638161,
+          "without_spaces": 0.48086431056583046
+        },
+        ">=": {
+          "with_spaces": 0.024720747115912836,
+          "without_spaces": 0.00018311664530305805
+        },
+        "<=": {
+          "with_spaces": 0.0672038088262223,
+          "without_spaces": 0.0007324665812122322
+        }
+      },
+      "containers": {
+        "multi_line": {
+          "_value": 0.807544405786486
+        },
+        "trailing_commas": {
+          "_value": 0.007141549166819264
+        }
+      }
+    },
+    "complexity": {
+      "cyclomatic_complexity": 1.3550631752426296,
+      "max_nesting_depth": 1.2133308917780625,
+      "total_lines": 9.371360556674603,
+      "avg_function_lines": 0.31295245071110295
+    },
+    "patterns": {
+      "library_calls": {
+        "numpy": {
+          "_value": 0.061686746987951804
+        },
+        "pandas": {
+          "_value": 0.01927710843373494
+        },
+        "sklearn": {
+          "_value": 0
+        },
+        "matplotlib": {
+          "_value": 0.004819277108433735
+        },
+        "tensorflow": {
+          "_value": 0.004819277108433735
+        },
+        "pytorch": {
+          "_value": 0.0019277108433734939
+        },
+        "requests": {
+          "_value": 0.0024096385542168677
+        },
+        "React": {
+          "_value": 0.003629764065335753
+        },
+        "jQuery": {
+          "_value": 0
+        },
+        "axios": {
+          "_value": 0.0018148820326678765
+        },
+        "express": {
+          "_value": 0
+        },
+        "vue": {
+          "_value": 0
+        },
+        "angular": {
+          "_value": 0
+        },
+        "stdio": {
+          "_value": 0.36363636363636365
+        },
+        "stdlib": {
+          "_value": 0.06060606060606061
+        },
+        "string": {
+          "_value": 0.4782608695652174
+        },
+        "std": {
+          "_value": 0
+        },
+        "serde": {
+          "_value": 0
+        },
+        "tokio": {
+          "_value": 0
+        },
+        "Stream": {
+          "_value": 0
+        },
+        "List": {
+          "_value": 0
+        },
+        "Map": {
+          "_value": 0
+        },
+        "ArrayList": {
+          "_value": 0
+        },
+        "HashMap": {
+          "_value": 0
+        },
+        "System": {
+          "_value": 3.111111111111111
+        },
+        "iostream": {
+          "_value": 0.7692307692307693
+        },
+        "vector": {
+          "_value": 0.38461538461538464
+        },
+        "algorithm": {
+          "_value": 0.23076923076923078
+        },
+        "fmt": {
+          "_value": 0
+        },
+        "net/http": {
+          "_value": 0
+        },
+        "encoding/json": {
+          "_value": 0
+        }
+      },
+      "try_except_count": {
+        "_value": {
+          "_value": 0.010986998718183483
+        }
+      },
+      "early_returns": {
+        "_value": {
+          "_value": 0.511078557040835
+        }
+      },
+      "none_returns": {
+        "_value": {
+          "_value": 0.011902581944698773
+        }
+      }
+    },
+    "total_snippets": 5461
+  },
+  "DeepSeek": {
+    "naming": {
+      "variables": {
+        "count": 2.77174476915096,
+        "cases": {
+          "lowercase": 2.230769230769231,
+          "PascalCase": 0.42818740399385563,
+          "camelCase": 0.3838883888388839,
+          "snake_case": 0.8374465284633102,
+          "UPPERCASE": 0.053231939163498096
+        },
+        "length": {
+          "avg": 4.3456578968317014,
+          "min": 3.1450804080926855,
+          "max": 5.8789555593982366
+        },
+        "single_char_count": 0.30918208542279096
+      },
+      "functions": {
+        "count": 1.0070897458066748,
+        "cases": {
+          "camelCase": 0.2402430474409909,
+          "snake_case": 0.5489119780435209,
+          "PascalCase": 0.016910069177555727,
+          "UPPERCASE": 0.00102880658436214,
+          "lowercase": 0.23948681397006416
+        },
+        "length": {
+          "avg": 4.502890300949267,
+          "min": 4.359674909216669,
+          "max": 4.661940169462217
+        },
+        "single_char_count": 0
+      },
+      "classes": {
+        "count": 0.28704824485561126,
+        "cases": {
+          "PascalCase": 0.24695652173913044,
+          "camelCase": 0,
+          "snake_case": 0.000778816199376947,
+          "UPPERCASE": 0,
+          "lowercase": 0.03083445750626325
+        },
+        "length": {
+          "avg": 1.135806098334198,
+          "min": 1.08715199723327,
+          "max": 1.1902126923742002
+        },
+        "single_char_count": 0
+      }
+    },
+    "comments": {
+      "total_comments": 1.1813937402732146,
+      "single_line_comments": 1.0129690472073318,
+      "python_comments": 0.5626837281687705,
+      "block_comments": 0.03752377658654678,
+      "docstrings": 0.130900916479336,
+      "comment_density": 10.810230606923527
+    },
+    "syntax": {
+      "functions_count": {
+        "_value": 0.4227909389590178
+      },
+      "classes_count": {
+        "_value": 0.13384056717966453
+      },
+      "control_flow": {
+        "if_statements": 0.18225834342037006,
+        "for_loops": 0.31281341864084383,
+        "while_loops": 0.024900570638077123,
+        "try_except": 0.02455472937921494
+      },
+      "indentation": {
+        "avg_spaces": 3.7939622076990434,
+        "avg_tabs": 0.0011300823054500562,
+        "mixes_tabs_spaces": 0
+      },
+      "line_length": {
+        "avg": 30.91535644190656,
+        "max": 64.40843852671624
+      },
+      "empty_lines": {
+        "_value": 0.9292754625626837
+      }
+    },
+    "consistency": {
+      "quotes": {
+        "single_quotes": {
+          "_value": 0.806328895037178
+        },
+        "double_quotes": {
+          "_value": 2.062597267854055
+        }
+      },
+      "operator_spacing": {
+        "+": {
+          "with_spaces": 0.43939131938440257,
+          "without_spaces": 0.2635310392529829
+        },
+        "-": {
+          "with_spaces": 0.878436797509943,
+          "without_spaces": 1.6794051530347571
+        },
+        "*": {
+          "with_spaces": 0.1772436451668684,
+          "without_spaces": 1.9382673352931004
+        },
+        "/": {
+          "with_spaces": 0.048417776240705514,
+          "without_spaces": 0.8353795607816012
+        },
+        "=": {
+          "with_spaces": 2.024900570638077,
+          "without_spaces": 0.7686321978212001
+        },
+        "==": {
+          "with_spaces": 0.16825177243645167,
+          "without_spaces": 0.017983745460833478
+        },
+        "!=": {
+          "with_spaces": 0.04201971295175515,
+          "without_spaces": 0.00017292062943109114
+        },
+        ">": {
+          "with_spaces": 0.09908352066401521,
+          "without_spaces": 0.47881722289469136
+        },
+        "<": {
+          "with_spaces": 0.13228428151478472,
+          "without_spaces": 0.4487290333736815
+        },
+        ">=": {
+          "with_spaces": 0.03060695140930313,
+          "without_spaces": 0.0003458412588621823
+        },
+        "<=": {
+          "with_spaces": 0.08663323534497666,
+          "without_spaces": 0.0003458412588621823
+        }
+      },
+      "containers": {
+        "multi_line": {
+          "_value": 1.0427113954694796
+        },
+        "trailing_commas": {
+          "_value": 0.010202317136434377
+        }
+      }
+    },
+    "complexity": {
+      "cyclomatic_complexity": 1.4186408438526716,
+      "max_nesting_depth": 1.293792149403424,
+      "total_lines": 12.252118277710531,
+      "avg_function_lines": 0.4338150408010342
+    },
+    "patterns": {
+      "library_calls": {
+        "numpy": {
+          "_value": 0.08018154311649017
+        },
+        "pandas": {
+          "_value": 0.030257186081694403
+        },
+        "sklearn": {
+          "_value": 0
+        },
+        "matplotlib": {
+          "_value": 0.01059001512859304
+        },
+        "tensorflow": {
+          "_value": 0.007564296520423601
+        },
+        "pytorch": {
+          "_value": 0.008572869389813415
+        },
+        "requests": {
+          "_value": 0.010085728693898134
+        },
+        "React": {
+          "_value": 0.00946372239747634
+        },
+        "jQuery": {
+          "_value": 0.0031545741324921135
+        },
+        "axios": {
+          "_value": 0.0015772870662460567
+        },
+        "express": {
+          "_value": 0.0015772870662460567
+        },
+        "vue": {
+          "_value": 0
+        },
+        "angular": {
+          "_value": 0.0015772870662460567
+        },
+        "stdio": {
+          "_value": 0.5185185185185185
+        },
+        "stdlib": {
+          "_value": 0.1111111111111111
+        },
+        "string": {
+          "_value": 0.6666666666666666
+        },
+        "std": {
+          "_value": 0
+        },
+        "serde": {
+          "_value": 0
+        },
+        "tokio": {
+          "_value": 0
+        },
+        "iostream": {
+          "_value": 0.7916666666666666
+        },
+        "vector": {
+          "_value": 0.5416666666666666
+        },
+        "algorithm": {
+          "_value": 0.16666666666666666
+        },
+        "Stream": {
+          "_value": 0
+        },
+        "List": {
+          "_value": 0
+        },
+        "Map": {
+          "_value": 0
+        },
+        "ArrayList": {
+          "_value": 0
+        },
+        "HashMap": {
+          "_value": 0
+        },
+        "System": {
+          "_value": 2.3333333333333335
+        },
+        "fmt": {
+          "_value": 0.16666666666666666
+        },
+        "net/http": {
+          "_value": 0
+        },
+        "encoding/json": {
+          "_value": 0
+        }
+      },
+      "try_except_count": {
+        "_value": {
+          "_value": 0.020404634272868753
+        }
+      },
+      "early_returns": {
+        "_value": {
+          "_value": 0.6254539166522566
+        }
+      },
+      "none_returns": {
+        "_value": {
+          "_value": 0.017810824831402387
+        }
+      }
+    },
+    "total_snippets": 5783
+  },
+  "Gemini": {
+    "naming": {
+      "variables": {
+        "count": 2.4397849462365593,
+        "cases": {
+          "lowercase": 1.7744893705710714,
+          "PascalCase": 0.3436563436563437,
+          "camelCase": 0.3889908256880734,
+          "snake_case": 0.8036342321219226,
+          "UPPERCASE": 0.03892733564013841
+        },
+        "length": {
+          "avg": 4.089078920598401,
+          "min": 2.8523297491039425,
+          "max": 5.590501792114695
+        },
+        "single_char_count": 0.25627240143369173
+      },
+      "functions": {
+        "count": 1.0985663082437276,
+        "cases": {
+          "camelCase": 0.21796165489404642,
+          "snake_case": 0.5962202804308068,
+          "PascalCase": 0.04641004641004641,
+          "UPPERCASE": 0,
+          "lowercase": 0.21102115434839383
+        },
+        "length": {
+          "avg": 5.623291054823313,
+          "min": 5.4575268817204305,
+          "max": 5.82078853046595
+        },
+        "single_char_count": 0
+      },
+      "classes": {
+        "count": 0.33046594982078853,
+        "cases": {
+          "PascalCase": 0.21839501648955661,
+          "camelCase": 0,
+          "snake_case": 0.004850444624090542,
+          "UPPERCASE": 0,
+          "lowercase": 0.08687106918238993
+        },
+        "length": {
+          "avg": 1.0978962564715253,
+          "min": 1.017562724014337,
+          "max": 1.1849462365591399
+        },
+        "single_char_count": 0
+      }
+    },
+    "comments": {
+      "total_comments": 1.8813620071684587,
+      "single_line_comments": 1.6114695340501792,
+      "python_comments": 0.7471326164874552,
+      "block_comments": 0.11451612903225807,
+      "docstrings": 0.1553763440860215,
+      "comment_density": 11.917713426346372
+    },
+    "syntax": {
+      "functions_count": {
+        "_value": 0.4150537634408602
+      },
+      "classes_count": {
+        "_value": 0.1553763440860215
+      },
+      "control_flow": {
+        "if_statements": 0.19767025089605736,
+        "for_loops": 0.22724014336917564,
+        "while_loops": 0.016666666666666666,
+        "try_except": 0.03118279569892473
+      },
+      "indentation": {
+        "avg_spaces": 2.748970481414877,
+        "avg_tabs": 0.0024549290812731672,
+        "mixes_tabs_spaces": 0.00017921146953405018
+      },
+      "line_length": {
+        "avg": 37.25400409454367,
+        "max": 81.1146953405018
+      },
+      "empty_lines": {
+        "_value": 0.9580645161290322
+      }
+    },
+    "consistency": {
+      "quotes": {
+        "single_quotes": {
+          "_value": 0.850179211469534
+        },
+        "double_quotes": {
+          "_value": 2.600179211469534
+        }
+      },
+      "operator_spacing": {
+        "+": {
+          "with_spaces": 0.410573476702509,
+          "without_spaces": 0.22903225806451613
+        },
+        "-": {
+          "with_spaces": 0.2060931899641577,
+          "without_spaces": 2.150179211469534
+        },
+        "*": {
+          "with_spaces": 1.300179211469534,
+          "without_spaces": 2.217741935483871
+        },
+        "/": {
+          "with_spaces": 0.05125448028673835,
+          "without_spaces": 0.8711469534050179
+        },
+        "=": {
+          "with_spaces": 1.8198924731182795,
+          "without_spaces": 0.624731182795699
+        },
+        "==": {
+          "with_spaces": 0.12724014336917563,
+          "without_spaces": 0.017921146953405017
+        },
+        "!=": {
+          "with_spaces": 0.03243727598566308,
+          "without_spaces": 0.0005376344086021505
+        },
+        ">": {
+          "with_spaces": 0.07616487455197132,
+          "without_spaces": 0.4697132616487455
+        },
+        "<": {
+          "with_spaces": 0.12992831541218638,
+          "without_spaces": 0.4827956989247312
+        },
+        ">=": {
+          "with_spaces": 0.03082437275985663,
+          "without_spaces": 0.00017921146953405018
+        },
+        "<=": {
+          "with_spaces": 0.07634408602150537,
+          "without_spaces": 0.0005376344086021505
+        }
+      },
+      "containers": {
+        "multi_line": {
+          "_value": 0.8293906810035843
+        },
+        "trailing_commas": {
+          "_value": 0.007168458781362007
+        }
+      }
+    },
+    "complexity": {
+      "cyclomatic_complexity": 1.4320788530465949,
+      "max_nesting_depth": 1.0919354838709678,
+      "total_lines": 12.837096774193549,
+      "avg_function_lines": 0.45828255675029866
+    },
+    "patterns": {
+      "library_calls": {
+        "numpy": {
+          "_value": 0.05506493506493507
+        },
+        "pandas": {
+          "_value": 0.023896103896103898
+        },
+        "sklearn": {
+          "_value": 0
+        },
+        "matplotlib": {
+          "_value": 0.01038961038961039
+        },
+        "tensorflow": {
+          "_value": 0.006233766233766234
+        },
+        "pytorch": {
+          "_value": 0.0015584415584415584
+        },
+        "requests": {
+          "_value": 0.008311688311688312
+        },
+        "React": {
+          "_value": 0.0018148820326678765
+        },
+        "jQuery": {
+          "_value": 0
+        },
+        "axios": {
+          "_value": 0
+        },
+        "express": {
+          "_value": 0
+        },
+        "vue": {
+          "_value": 0
+        },
+        "angular": {
+          "_value": 0.0018148820326678765
+        },
+        "std": {
+          "_value": 0.006578947368421052
+        },
+        "serde": {
+          "_value": 0
+        },
+        "tokio": {
+          "_value": 0
+        },
+        "stdio": {
+          "_value": 0.4117647058823529
+        },
+        "stdlib": {
+          "_value": 0.09803921568627451
+        },
+        "string": {
+          "_value": 0.9054054054054054
+        },
+        "iostream": {
+          "_value": 0.8260869565217391
+        },
+        "vector": {
+          "_value": 0.391304347826087
+        },
+        "algorithm": {
+          "_value": 0.13043478260869565
+        },
+        "Stream": {
+          "_value": 0
+        },
+        "List": {
+          "_value": 0.016129032258064516
+        },
+        "Map": {
+          "_value": 0
+        },
+        "ArrayList": {
+          "_value": 0
+        },
+        "HashMap": {
+          "_value": 0
+        },
+        "System": {
+          "_value": 2.967741935483871
+        },
+        "fmt": {
+          "_value": 0.3333333333333333
+        },
+        "net/http": {
+          "_value": 0
+        },
+        "encoding/json": {
+          "_value": 0
+        }
+      },
+      "try_except_count": {
+        "_value": {
+          "_value": 0.02204301075268817
+        }
+      },
+      "early_returns": {
+        "_value": {
+          "_value": 0.41397849462365593
+        }
+      },
+      "none_returns": {
+        "_value": {
+          "_value": 0.017204301075268817
+        }
+      }
+    },
+    "total_snippets": 5580
+  }
+}

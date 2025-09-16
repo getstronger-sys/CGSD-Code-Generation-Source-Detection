@@ -1,2 +1,78 @@
-*/
-*.sh
+# Python虚拟环境
+venv/
+env/
+.env/
+*.venv/
+
+# 日志文件
+*.log
+*.log.*
+logs/
+
+# 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 构建文件
+build/
+dist/
+*.egg-info/
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 临时文件
+*.tmp
+*.temp
+
+# 数据文件
+*.db
+*.sqlite
+*.csv
+*.xlsx
+*.xls
+filtered_response/
+response_json/
+
+# 模型和大文件
+safetensors/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+classifier_chat/
+classifier_chat_new/
+
+# 测试报告
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+
+# 临时备份
+*.bak
+*.old
+*.~*
+
+# 训练检查点
+checkpoint*
+trainer_state.json
+training_args.bin
